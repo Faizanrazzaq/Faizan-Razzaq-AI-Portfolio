@@ -64,6 +64,7 @@ My course work shows how the choice of image representation affects model perfor
 ## Contact
 
 - GitHub: [Faizanrazzaq](https://github.com/Faizanrazzaq)
+- Email: W218490698@student.hccs.edu
 
 ## Attribution
 
