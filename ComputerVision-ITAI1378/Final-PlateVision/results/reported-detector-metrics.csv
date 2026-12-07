@@ -1,0 +1,5 @@
+metric,reported_value_percent,evidence
+mAP50,96.8,Team final README and committed CSV
+Precision,98.8,Team final README and committed CSV
+Recall,94.0,Team final README and committed CSV
+mAP50-95,68.7,Team final README and committed CSV

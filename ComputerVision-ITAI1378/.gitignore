@@ -1,0 +1,13 @@
+# Local environments and notebook caches
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env
+*.key
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+.DS_Store
+Thumbs.db

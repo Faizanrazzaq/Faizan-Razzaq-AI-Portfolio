@@ -1,0 +1,4 @@
+question,ground_truth,saved_model_answer,correct
+Highest sales month,June,Jun,True
+March units,140,140.,True
+April to May direction,Down,Up.,False
